@@ -1,6 +1,8 @@
-# Welcome to the AERO AI Wiki
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&lines=WELCOME+TO+THE+AERO+AI+WIKI;Your+Pocket+Jarvis+for+Android.;Fast.+Lightweight.+Built+Different." alt="Typing SVG" />
+</div>
 
-**AERO** is a Jarvis-style mobile AI voice assistant built specifically for Android devices. It is designed to run smoothly even on budget hardware and slower internet connections, bringing hands-free voice control, smart automation, and real-time AI responses directly to your pocket.
+> **AERO** is a Jarvis-style mobile AI voice assistant built specifically for Android devices. It is designed to run smoothly even on budget hardware and slower internet connections, bringing hands-free voice control, smart automation, and real-time AI responses directly to your pocket.
 
 ---
 
@@ -16,10 +18,10 @@
 ## Wiki Navigation
 
 * **Page 1: Home** *(You are here)*
-* **Page 2:** Architecture & How It Works
-* **Page 3:** Installation & Setup Guide
-* **Page 4:** Voice Commands & App Connectors
-* **Page 5:** Troubleshooting & FAQs
+* **Page 2:** [Architecture & How It Works](Architecture-&-How-It-Works)
+* **Page 3:** [Installation & Setup Guide](Installation-&-Setup-Guide)
+* **Page 4:** [Voice Commands & Connectors](Voice-Commands-&-Connectors)
+* **Page 5:** [Troubleshooting & FAQs](Troubleshooting-&-FAQs)
 
 ---
 
@@ -42,4 +44,6 @@
 
 ---
 
-*Next: Check out **Page 2: Architecture & How It Works** to understand the backend and voice pipeline.*# ## ### 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=E94560&center=true&vCenter=true&width=480&lines=Next+Up%3A+Page+2+%E2%80%94+Architecture+%26+How+It+Works" alt="Next Page SVG" />
+</div>
